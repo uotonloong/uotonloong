@@ -51,7 +51,7 @@ def render(data, now):
         raw = str(f.get("status_kind") or f.get("status") or "").strip().lower()
         label, tone = next(((label, tone) for prefix, label, tone in RULES if raw.startswith(prefix)), ("计划" if raw in ("", "unknown", "n/a", "未提供") else "—", "#b5c8db"))
         candidates[(planned, number, dest)] = (time, number, dest, label, tone)
-    return draw([candidates[k] for k in sorted(candidates)[:4]], "历史快照" if stale else "")
+    return draw([candidates[k] for k in sorted(candidates)[:4]], "历史快照" if stale else "快照预览")
 
 
 def unavailable():

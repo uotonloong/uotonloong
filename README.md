@@ -6,4 +6,11 @@
 
 [出发](https://uotonloong.github.io/FlightBoard/mini.html?view=dep) · [到达](https://uotonloong.github.io/FlightBoard/mini.html?view=arr)
 
-[![双市场指数：上证综指与纳斯达克综合指数](assets/market-indices.svg)](https://uotonloong.github.io/uotonloong/)
+### 双市场指数
+
+<p>
+<a href="https://www.eoddata.com/stockquote/SHG/000001.htm"><img alt="上证综指日线走势图" width="350" src="https://chart.eoddata.com/?e=SHG&amp;s=000001&amp;w=550&amp;h=300"></a>
+<a href="https://www.eoddata.com/stockquote/INDEX/COMP.htm"><img alt="纳斯达克综合指数日线走势图" width="350" src="https://chart.eoddata.com/?e=INDEX&amp;s=COMP&amp;w=550&amp;h=300"></a>
+</p>
+
+[打开行情页：每 5 分钟检查图表、查看不同区间](https://uotonloong.github.io/uotonloong/) · [图表：EODData 日线收盘](https://www.eoddata.com/products/webmasters.aspx)

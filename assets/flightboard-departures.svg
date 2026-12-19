@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="202" viewBox="0 0 590 202" role="img" aria-labelledby="preview-title">
+<title id="preview-title">出发航班四行预览</title><defs><clipPath id="frame"><rect width="590" height="202" rx="12"/></clipPath></defs>
+<g clip-path="url(#frame)" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="19">
+<rect width="590" height="202" fill="#0b1727"/><rect width="590" height="42" fill="#245a75"/>
+<text x="295" y="28" fill="#f5fbff" font-size="21" text-anchor="middle" font-weight="700">出发</text>
+<rect y="42" width="590" height="40" fill="#0d1b2e"/><path d="M0 42h590" stroke="#27384e"/>
+<text y="68" fill="#e5edf6"><tspan x="24" fill="#ffe097" font-weight="700">11:20</tspan><tspan x="162" font-weight="650">BR852</tspan><tspan x="315">TPE</tspan><tspan x="568" text-anchor="end" fill="#ffb382">登机结束</tspan></text>
+<rect y="82" width="590" height="40" fill="#0b1727"/><path d="M0 82h590" stroke="#27384e"/>
+<text y="108" fill="#e5edf6"><tspan x="24" fill="#ffe097" font-weight="700">11:25</tspan><tspan x="162" font-weight="650">PR301</tspan><tspan x="315">MNL</tspan><tspan x="568" text-anchor="end" fill="#9ee4c2">登机中</tspan></text>
+<rect y="122" width="590" height="40" fill="#0d1b2e"/><path d="M0 122h590" stroke="#27384e"/>
+<text y="148" fill="#e5edf6"><tspan x="24" fill="#ffe097" font-weight="700">11:25</tspan><tspan x="162" font-weight="650">UA153</tspan><tspan x="315">LAX</tspan><tspan x="568" text-anchor="end" fill="#ffb382">登机结束</tspan></text>
+<rect y="162" width="590" height="40" fill="#0b1727"/><path d="M0 162h590" stroke="#27384e"/>
+<text y="188" fill="#e5edf6"><tspan x="24" fill="#ffe097" font-weight="700">11:25</tspan><tspan x="162" font-weight="650">UO110</tspan><tspan x="315">TPE</tspan><tspan x="568" text-anchor="end" fill="#ffb382">登机结束</tspan></text>
+</g></svg>

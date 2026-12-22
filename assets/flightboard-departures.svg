@@ -5,11 +5,11 @@
 <text x="295" y="28" fill="#f5fbff" font-size="21" text-anchor="middle" font-weight="700">出发</text>
 <text x="568" y="28" fill="#ffe1a2" text-anchor="end" font-size="14">快照预览</text>
 <rect y="42" width="590" height="40" fill="#0d1b2e"/><path d="M0 42h590" stroke="#27384e"/>
-<text y="68" fill="#e5edf6"><tspan x="24" fill="#ffe097" font-weight="700">01:25</tspan><tspan x="162" font-weight="650">CX524</tspan><tspan x="315">NRT</tspan><tspan x="568" text-anchor="end" fill="#b5c8db">计划</tspan></text>
+<text y="68" fill="#e5edf6"><tspan x="24" fill="#ffe097" font-weight="700">07:15</tspan><tspan x="162" font-weight="650">UO618</tspan><tspan x="315">ICN</tspan><tspan x="568" text-anchor="end" fill="#b5c8db">计划</tspan></text>
 <rect y="82" width="590" height="40" fill="#0b1727"/><path d="M0 82h590" stroke="#27384e"/>
-<text y="108" fill="#e5edf6"><tspan x="24" fill="#ffe097" font-weight="700">01:40</tspan><tspan x="162" font-weight="650">CX659</tspan><tspan x="315">SIN</tspan><tspan x="568" text-anchor="end" fill="#b5c8db">计划</tspan></text>
+<text y="108" fill="#e5edf6"><tspan x="24" fill="#ffe097" font-weight="700">07:20</tspan><tspan x="162" font-weight="650">CX334</tspan><tspan x="315">PEK</tspan><tspan x="568" text-anchor="end" fill="#b5c8db">计划</tspan></text>
 <rect y="122" width="590" height="40" fill="#0d1b2e"/><path d="M0 122h590" stroke="#27384e"/>
-<text y="148" fill="#e5edf6"><tspan x="24" fill="#ffe097" font-weight="700">01:45</tspan><tspan x="162" font-weight="650">MM068</tspan><tspan x="315">KIX</tspan><tspan x="568" text-anchor="end" fill="#b5c8db">计划</tspan></text>
+<text y="148" fill="#e5edf6"><tspan x="24" fill="#ffe097" font-weight="700">07:25</tspan><tspan x="162" font-weight="650">UO724</tspan><tspan x="315">HKT</tspan><tspan x="568" text-anchor="end" fill="#b5c8db">计划</tspan></text>
 <rect y="162" width="590" height="40" fill="#0b1727"/><path d="M0 162h590" stroke="#27384e"/>
-<text y="188" fill="#e5edf6"><tspan x="24" fill="#ffe097" font-weight="700">01:50</tspan><tspan x="162" font-weight="650">CX566</tspan><tspan x="315">KIX</tspan><tspan x="568" text-anchor="end" fill="#b5c8db">计划</tspan></text>
+<text y="188" fill="#e5edf6"><tspan x="24" fill="#ffe097" font-weight="700">07:30</tspan><tspan x="162" font-weight="650">CX907</tspan><tspan x="315">MNL</tspan><tspan x="568" text-anchor="end" fill="#b5c8db">计划</tspan></text>
 </g></svg>

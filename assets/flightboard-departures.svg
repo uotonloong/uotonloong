@@ -5,11 +5,11 @@
 <text x="295" y="28" fill="#f5fbff" font-size="21" text-anchor="middle" font-weight="700">出发</text>
 <text x="568" y="28" fill="#ffe1a2" text-anchor="end" font-size="14">快照预览</text>
 <rect y="42" width="590" height="40" fill="#0d1b2e"/><path d="M0 42h590" stroke="#27384e"/>
-<text y="68" fill="#e5edf6"><tspan x="24" fill="#ffe097" font-weight="700">10:40</tspan><tspan x="162" font-weight="650">CX239</tspan><tspan x="315">LHR</tspan><tspan x="568" text-anchor="end" fill="#ffb382">登机结束</tspan></text>
+<text y="68" fill="#e5edf6"><tspan x="24" fill="#ffe097" font-weight="700">17:05</tspan><tspan x="162" font-weight="650">CX312</tspan><tspan x="315">PEK</tspan><tspan x="568" text-anchor="end" fill="#9ee4c2">催促登机</tspan></text>
 <rect y="82" width="590" height="40" fill="#0b1727"/><path d="M0 82h590" stroke="#27384e"/>
-<text y="108" fill="#e5edf6"><tspan x="24" fill="#ffe097" font-weight="700">10:40</tspan><tspan x="162" font-weight="650">CX424</tspan><tspan x="315">KHH</tspan><tspan x="568" text-anchor="end" fill="#ffb382">登机结束</tspan></text>
+<text y="108" fill="#e5edf6"><tspan x="24" fill="#ffe097" font-weight="700">17:05</tspan><tspan x="162" font-weight="650">MU734</tspan><tspan x="315">KMG</tspan><tspan x="568" text-anchor="end" fill="#9ee4c2">催促登机</tspan></text>
 <rect y="122" width="590" height="40" fill="#0d1b2e"/><path d="M0 122h590" stroke="#27384e"/>
-<text y="148" fill="#e5edf6"><tspan x="24" fill="#ffe097" font-weight="700">10:45</tspan><tspan x="162" font-weight="650">AC008</tspan><tspan x="315">YVR</tspan><tspan x="568" text-anchor="end" fill="#ffb382">登机结束</tspan></text>
+<text y="148" fill="#e5edf6"><tspan x="24" fill="#ffe097" font-weight="700">17:05</tspan><tspan x="162" font-weight="650">PG806</tspan><tspan x="315">USM</tspan><tspan x="568" text-anchor="end" fill="#9ee4c2">即将登机</tspan></text>
 <rect y="162" width="590" height="40" fill="#0b1727"/><path d="M0 162h590" stroke="#27384e"/>
-<text y="188" fill="#e5edf6"><tspan x="24" fill="#ffe097" font-weight="700">10:45</tspan><tspan x="162" font-weight="650">CX376</tspan><tspan x="315">PVG</tspan><tspan x="568" text-anchor="end" fill="#ffb382">登机结束</tspan></text>
+<text y="188" fill="#e5edf6"><tspan x="24" fill="#ffe097" font-weight="700">17:20</tspan><tspan x="162" font-weight="650">GJ8054</tspan><tspan x="315">HGH</tspan><tspan x="568" text-anchor="end" fill="#9ee4c2">登机中</tspan></text>
 </g></svg>

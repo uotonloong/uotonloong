@@ -5,11 +5,11 @@
 <text x="295" y="28" fill="#f5fbff" font-size="21" text-anchor="middle" font-weight="700">出发</text>
 <text x="568" y="28" fill="#ffe1a2" text-anchor="end" font-size="14">快照预览</text>
 <rect y="42" width="590" height="40" fill="#0d1b2e"/><path d="M0 42h590" stroke="#27384e"/>
-<text y="68" fill="#e5edf6"><tspan x="24" fill="#ffe097" font-weight="700">15:50</tspan><tspan x="162" font-weight="650">CX719</tspan><tspan x="315">CGK</tspan><tspan x="568" text-anchor="end" fill="#b5c8db">计划</tspan></text>
+<text y="68" fill="#e5edf6"><tspan x="24" fill="#ffe097" font-weight="700">23:30</tspan><tspan x="162" font-weight="650">CX173</tspan><tspan x="315">ADL</tspan><tspan x="568" text-anchor="end" fill="#9ee4c2">催促登机</tspan></text>
 <rect y="82" width="590" height="40" fill="#0b1727"/><path d="M0 82h590" stroke="#27384e"/>
-<text y="108" fill="#e5edf6"><tspan x="24" fill="#ffe097" font-weight="700">15:50</tspan><tspan x="162" font-weight="650">CX962</tspan><tspan x="315">HGH</tspan><tspan x="568" text-anchor="end" fill="#b5c8db">计划</tspan></text>
+<text y="108" fill="#e5edf6"><tspan x="24" fill="#ffe097" font-weight="700">23:30</tspan><tspan x="162" font-weight="650">CX271</tspan><tspan x="315">AMS</tspan><tspan x="568" text-anchor="end" fill="#9ee4c2">催促登机</tspan></text>
 <rect y="122" width="590" height="40" fill="#0d1b2e"/><path d="M0 122h590" stroke="#27384e"/>
-<text y="148" fill="#e5edf6"><tspan x="24" fill="#ffe097" font-weight="700">15:50</tspan><tspan x="162" font-weight="650">UO824</tspan><tspan x="315">OKA</tspan><tspan x="568" text-anchor="end" fill="#b5c8db">计划</tspan></text>
+<text y="148" fill="#e5edf6"><tspan x="24" fill="#ffe097" font-weight="700">23:30</tspan><tspan x="162" font-weight="650">LX139</tspan><tspan x="315">ZRH</tspan><tspan x="568" text-anchor="end" fill="#9ee4c2">登机中</tspan></text>
 <rect y="162" width="590" height="40" fill="#0b1727"/><path d="M0 162h590" stroke="#27384e"/>
-<text y="188" fill="#e5edf6"><tspan x="24" fill="#ffe097" font-weight="700">15:55</tspan><tspan x="162" font-weight="650">ET644</tspan><tspan x="315">MNL</tspan><tspan x="568" text-anchor="end" fill="#b5c8db">计划</tspan></text>
+<text y="188" fill="#e5edf6"><tspan x="24" fill="#ffe097" font-weight="700">23:35</tspan><tspan x="162" font-weight="650">HX767</tspan><tspan x="315">BKK</tspan><tspan x="568" text-anchor="end" fill="#9ee4c2">催促登机</tspan></text>
 </g></svg>

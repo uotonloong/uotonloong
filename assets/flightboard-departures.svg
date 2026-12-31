@@ -3,7 +3,7 @@
 <g clip-path="url(#frame)" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="19">
 <rect width="590" height="202" fill="#0b1727"/><rect width="590" height="42" fill="#245a75"/>
 <text x="295" y="28" fill="#f5fbff" font-size="21" text-anchor="middle" font-weight="700">出发</text>
-<text x="568" y="28" fill="#ffe1a2" text-anchor="end" font-size="14">快照预览</text>
+<text x="568" y="28" fill="#ffe1a2" text-anchor="end" font-size="14">历史快照</text>
 <rect y="42" width="590" height="40" fill="#0d1b2e"/><path d="M0 42h590" stroke="#27384e"/>
 <text y="68" fill="#e5edf6"><tspan x="24" fill="#ffe097" font-weight="700">07:15</tspan><tspan x="162" font-weight="650">UO618</tspan><tspan x="315">ICN</tspan><tspan x="568" text-anchor="end" fill="#b5c8db">计划</tspan></text>
 <rect y="82" width="590" height="40" fill="#0b1727"/><path d="M0 82h590" stroke="#27384e"/>
